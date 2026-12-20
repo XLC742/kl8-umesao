@@ -138,8 +138,8 @@ body{font-family:'PingFang SC','Microsoft YaHei',sans-serif;background:linear-gr
   </div>
 
   <div class="data-info" id="dataInfo">
-    <span>最新期号: <b id="infoPeriod">2026339</b></span>
-    <span>开奖日期: <b id="infoDate">2026-12-19(六)</b></span>
+    <span>最新期号: <b id="infoPeriod">2026340</b></span>
+    <span>开奖日期: <b id="infoDate">2026-12-20(日)</b></span>
     <span>数据来源: <b id="infoSource" style="color:#ff8c00">本地数据</b></span>
     <button class="refresh-btn" id="refreshBtn" onclick="manualRefresh()">更新数据</button>
   </div>
@@ -257,6 +257,7 @@ body{font-family:'PingFang SC','Microsoft YaHei',sans-serif;background:linear-gr
 <script>
 // ====== 近20期开奖数据（来源：中国福彩官方） ======
 const draws = [
+  {period:"2026340",date:"2026-12-20(日)",nums:[7,11,12,13,17,26,27,44,47,48,52,54,56,57,63,67,70,71,73,76]},
   {period:"2026339",date:"2026-12-19(六)",nums:[4,10,14,17,18,19,23,24,25,28,32,44,47,52,54,56,57,62,72,75]},
   {period:"2026338",date:"2026-12-18(五)",nums:[2,8,9,13,16,20,24,25,28,32,38,39,48,49,55,63,67,73,76,77]},
   {period:"2026337",date:"2026-12-17(四)",nums:[4,5,7,9,12,26,27,31,33,35,36,37,40,45,48,57,58,73,79,80]},
@@ -287,8 +288,7 @@ const draws = [
   {period:"2026312",date:"2026-11-22(日)",nums:[6,7,9,11,15,17,19,28,30,31,33,36,42,43,44,51,59,62,63,79]},
   {period:"2026311",date:"2026-11-21(六)",nums:[1,5,9,10,14,16,17,25,29,33,35,40,54,57,58,59,62,64,66,67]},
   {period:"2026310",date:"2026-11-20(五)",nums:[6,9,16,17,18,19,21,25,28,31,35,37,41,49,52,54,62,64,75,77]},
-  {period:"2026309",date:"2026-11-19(四)",nums:[2,5,9,12,13,17,20,21,23,26,35,39,44,47,49,50,53,57,64,74]},
-  {period:"2026308",date:"2026-11-18(三)",nums:[3,8,9,12,15,18,25,31,35,36,48,51,56,57,58,59,70,71,77,80]}
+  {period:"2026309",date:"2026-11-19(四)",nums:[2,5,9,12,13,17,20,21,23,26,35,39,44,47,49,50,53,57,64,74]}
 ];
 
 const ALL_NUMS = Array.from({length:80},(_,i)=>i+1);
